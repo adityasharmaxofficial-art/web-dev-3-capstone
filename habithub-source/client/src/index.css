@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f1220; color: #e8eaf6; }
+nav { display: flex; gap: 16px; align-items: center; padding: 14px 24px; background: #171b30; border-bottom: 1px solid #262b4a; }
+nav a { color: #9aa5ff; text-decoration: none; }
+main { max-width: 860px; margin: 24px auto; padding: 0 16px; }
+.card { background: #171b30; border: 1px solid #262b4a; border-radius: 12px; padding: 16px; margin-bottom: 14px; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+.card.row { margin-bottom: 14px; }
+.habit { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.habit h3 { margin: 0 0 4px; }
+.grow { flex: 1; }
+input, select { padding: 10px 12px; border-radius: 8px; border: 1px solid #323867; background: #0f1220; color: inherit; flex: 1; min-width: 0; }
+button { padding: 10px 16px; border: 0; border-radius: 8px; background: #5b6cff; color: #fff; cursor: pointer; font-weight: 600; }
+button.ghost { background: transparent; border: 1px solid #323867; color: #c5cbff; }
+button.danger { color: #ff8a8a; }
+button.done { background: #1f9d63; }
+.streak { text-align: center; font-size: 20px; min-width: 70px; }
+.streak small { display: block; font-size: 11px; color: #8a90b8; }
+.muted { color: #8a90b8; }
+.err { color: #ff8a8a; }
+.auth { max-width: 360px; margin: 60px auto; display: flex; flex-direction: column; gap: 12px; }
+.auth input { flex: none; }
+.auth a { color: #9aa5ff; }
+.bar { height: 10px; background: #0f1220; border-radius: 6px; overflow: hidden; }
+.bar div { height: 100%; background: #5b6cff; }
+.rep { margin-top: 14px; }
+.stats h2 { margin: 0; font-size: 32px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #262b4a; }
